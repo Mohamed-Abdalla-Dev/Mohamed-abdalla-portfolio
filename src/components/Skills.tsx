@@ -147,7 +147,7 @@ export async function Skills({ locale }: { locale: Locale }) {
                     className={`pointer-events-none absolute -top-12 start-1/2 h-28 w-56 -translate-x-1/2 rounded-full blur-3xl rtl:translate-x-1/2 ${theme.topGlow}`}
                   />
 
-                  <div className="relative flex flex-1 flex-col p-6 sm:p-7">
+                  <div className="relative flex flex-1 flex-col p-5 sm:p-7">
                     {/* Card Header */}
                     <div className="flex items-center gap-3.5">
                       <div
@@ -165,13 +165,13 @@ export async function Skills({ locale }: { locale: Locale }) {
                     </p>
 
                     {/* 2-Column Clean Skill Pills Grid */}
-                    <div className="mt-6 grid grid-cols-2 gap-2.5">
+                    <div className="mt-6 grid grid-cols-2 gap-2 sm:gap-2.5">
                       {group.items.map((item) => {
                         const ItemIcon = skillIconMap[item.icon];
                         return (
                           <div
                             key={item.label.en}
-                            className={`flex items-center gap-2.5 rounded-xl border border-white/[0.08] bg-slate-950/75 px-3 py-2.5 text-xs font-medium text-slate-200 transition sm:text-[13px] ${theme.pillHover}`}
+                            className={`flex min-w-0 items-center gap-2 rounded-xl border border-white/[0.08] bg-slate-950/75 px-2.5 py-2.5 text-xs font-medium text-slate-200 transition sm:gap-2.5 sm:px-3 sm:text-[13px] ${theme.pillHover}`}
                           >
                             <ItemIcon
                               className={`h-4 w-4 shrink-0 ${theme.pillIcon}`}

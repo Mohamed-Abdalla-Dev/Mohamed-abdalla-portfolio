@@ -76,7 +76,7 @@ export async function Hero({ locale }: { locale: Locale }) {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="mx-auto flex max-w-4xl flex-col items-center text-center">
           {/* Founder Identity & Availability Pill */}
-          <div className="inline-flex items-center gap-3 rounded-full border border-white/10 bg-slate-900/80 py-1.5 ps-2 pe-4 shadow-lg shadow-black/20 backdrop-blur-md">
+          <div className="inline-flex max-w-full flex-wrap items-center justify-center gap-2.5 rounded-full border border-white/10 bg-slate-900/80 py-1.5 ps-2 pe-3.5 shadow-lg shadow-black/20 backdrop-blur-md sm:gap-3 sm:pe-4">
             <div className="relative h-8 w-8 overflow-hidden rounded-full ring-2 ring-cyan-400/40">
               <Image
                 src={personalInfo.avatar}
@@ -103,7 +103,7 @@ export async function Hero({ locale }: { locale: Locale }) {
           </div>
 
           {/* Wide, Spacious Editorial Headline */}
-          <h1 className="mt-8 font-display text-4xl font-bold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.55rem] xl:text-[3.85rem] rtl:leading-[1.24]">
+          <h1 className="mt-7 font-display text-[1.95rem] font-bold leading-[1.15] tracking-tight text-white sm:mt-8 sm:text-5xl lg:text-[3.55rem] xl:text-[3.85rem] rtl:leading-[1.28]">
             {t("headlineBefore")}
             <span className="bg-gradient-to-r from-cyan-300 via-cyan-400 to-teal-300 bg-clip-text text-transparent">
               {t("headlineHighlight")}

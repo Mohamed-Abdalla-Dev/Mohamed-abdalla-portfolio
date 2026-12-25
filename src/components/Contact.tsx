@@ -213,23 +213,23 @@ export function Contact() {
               href={personalInfo.social.whatsapp}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-slate-900/60 p-4 transition hover:border-emerald-400/35 hover:bg-slate-900/90"
+              className="group flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-slate-900/60 p-4 transition hover:border-emerald-400/35 hover:bg-slate-900/90"
             >
-              <div className="flex items-center gap-3.5">
+              <div className="flex min-w-0 items-center gap-3.5">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-emerald-400/20 bg-emerald-400/10 text-emerald-400">
                   <MessageCircle className="h-5 w-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-slate-400">{t("whatsappLabel")}</p>
                   <p
                     dir="ltr"
-                    className="text-sm font-medium text-slate-100 transition group-hover:text-emerald-300"
+                    className="truncate text-sm font-medium text-slate-100 transition group-hover:text-emerald-300"
                   >
                     {personalInfo.phone}
                   </p>
                 </div>
               </div>
-              <span className="rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">
+              <span className="shrink-0 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-medium text-emerald-300">
                 {t("chatNow")}
               </span>
             </a>

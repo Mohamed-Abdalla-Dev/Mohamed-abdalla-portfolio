@@ -38,7 +38,7 @@ export function Navbar() {
       </a>
 
       <header className="fixed inset-x-0 top-0 z-50 border-b border-white/[0.08] bg-[#030712]/80 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3.5 sm:px-8 lg:px-10">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-8 lg:px-10">
           <Link
             href="/"
             dir="ltr"
