@@ -68,7 +68,7 @@ export async function Hero({ locale }: { locale: Locale }) {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10"
       >
-        <div className="bg-grid-pattern absolute inset-0 opacity-50 [mask-image:radial-gradient(ellipse_at_center_top,black_25%,transparent_75%)]" />
+        <div className="bg-grid-pattern absolute inset-0 opacity-50 mask-[radial-gradient(ellipse_at_center_top,black_25%,transparent_75%)]" />
         <div className="absolute -top-32 start-1/2 h-[460px] w-[860px] -translate-x-1/2 rounded-full bg-cyan-500/[0.14] blur-[130px] rtl:translate-x-1/2" />
         <div className="absolute top-1/2 start-1/4 h-72 w-72 rounded-full bg-teal-500/[0.08] blur-[110px]" />
       </div>

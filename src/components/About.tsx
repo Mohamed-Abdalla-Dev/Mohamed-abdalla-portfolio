@@ -51,7 +51,7 @@ export async function About({ locale }: { locale: Locale }) {
   return (
     <section
       id="about"
-      className="relative border-t border-white/[0.06] bg-slate-950/60 py-20 sm:py-28"
+      className="relative border-t border-white/6 bg-slate-950/60 py-20 sm:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="grid items-start gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
